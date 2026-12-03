@@ -1,0 +1,575 @@
+{
+  "run_id": "base",
+  "backend": "mlx",
+  "when": "2026-11-25T19:20:50+00:00",
+  "config": {
+    "model": "Qwen/Qwen3-1.7B-MLX-4bit"
+  },
+  "marker_freq": {
+    "sg": 0.0011,
+    "my": 0.0154
+  },
+  "human_baseline": {
+    "sg": null,
+    "my": 0.0194
+  },
+  "regression_pass_rate": 0.9,
+  "regression": [
+    {
+      "id": "rg01",
+      "pass": false,
+      "reasons": [
+        "missing any of ['kuala lumpur', 'kl']"
+      ],
+      "output": "Islamabad."
+    },
+    {
+      "id": "rg02",
+      "pass": true,
+      "reasons": [],
+      "output": "1. Red  \n2. Blue  \n3. Yellow"
+    },
+    {
+      "id": "rg03",
+      "pass": true,
+      "reasons": [],
+      "output": "I apologize for missing the business meeting; I was unavoidably delayed due to an urgent personal matter and will make sure to follow up promptly."
+    },
+    {
+      "id": "rg04",
+      "pass": true,
+      "reasons": [],
+      "output": "\"Aiyo, the thing cannot work lah.\" \n\nThis is a colloquial or informal expression in English, often used in a conversational or spoken context. The phrase \"Aiyo\" is a common expression in the Malay language, which is spoken in Malaysia and Indonesia. The phrase \"the thing cannot work lah\" is a way of saying \"the thing cannot work\" in a casual or informal tone.\n\nIn standard English, the equivalent would be:\n\n**\"Aiyoh, the thing can't work.\"**\n\nOr, more naturally, depending on the context:\n\n**\"Aiyoh, that thing can't work.\"**\n\nIf you're looking for a more formal or standard translation, it might be:\n\n**\"Aiyoh, that thing cannot work.\"**\n\nBut in standard English"
+    },
+    {
+      "id": "rg05",
+      "pass": true,
+      "reasons": [],
+      "output": "To find the product of 17 and 4:\n\n$$\n17 \\times 4 = 68\n$$\n\nSo, the result is **68**."
+    },
+    {
+      "id": "rg06",
+      "pass": true,
+      "reasons": [],
+      "output": "The sun is a star at the center of the solar system."
+    },
+    {
+      "id": "rg07",
+      "pass": true,
+      "reasons": [],
+      "output": "OK"
+    },
+    {
+      "id": "rg08",
+      "pass": true,
+      "reasons": [],
+      "output": "You can write a Python one-liner that reverses a string using slicing:\n\n```python\ns = \"hello world\"\nreversed_s = s[::-1]\nprint(reversed_s)\n```\n\nThis will output: `dlrow olleh`\n\nFor a one-liner that does it all in one line:\n\n```python\ns = \"hello world\"[::-1]\nprint(s)\n```\n\nThis is a concise and readable one-liner."
+    },
+    {
+      "id": "rg09",
+      "pass": true,
+      "reasons": [],
+      "output": "Thailand is a country in Southeast Asia, and it borders the following two countries:\n\n1. **Myanmar (Burma)** – to the northwest.\n2. **Laos** – to the northeast.\n\nThese are the two countries that share a border with Thailand."
+    },
+    {
+      "id": "rg10",
+      "pass": true,
+      "reasons": [],
+      "output": "A mortgage is a legal agreement between a borrower and a lender, where the borrower agrees to repay a loan with interest over a specified period, typically using a property as collateral. The property serves as security for the loan, ensuring the lender can recover the principal in case of default."
+    }
+  ],
+  "generations": [
+    {
+      "id": "sg01",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "eh you free this weekend or not",
+      "output": "I'm sorry, but I can't provide information or opinions on personal events like \"eh you free this weekend or not.\" If you have a question about something else, feel free to ask!",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg02",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "why you never reply my message yesterday",
+      "output": "I'm sorry, but I can't reply to messages from people I don't know. If you have a question or need help, feel free to ask! 😊",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg03",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "bro I just got my bonus, how ah celebrate how",
+      "output": "Hey! I'm glad you got your bonus! 🎉 You deserve to celebrate. Here are some ideas to make your bonus day special:\n\n### 🎁 Party Time\n- **Throw a small party** with friends or family.\n- **Dinner out** or a nice restaurant.\n- **Party at home** with a playlist and some fun decorations.\n\n### 🎁 Gift Ideas\n- **Buy something you love** (like a new movie, book, or gadget).\n- **Buy a gift for someone special** (a friend, family member, or a loved one).\n- **Buy a gift for yourself** (like a new outfit, a spa day, or a treat).\n\n### 🎁 Self-Care\n- **Take a day off** to relax and enjoy",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg04",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "you watched the new movie already?",
+      "output": "I haven't watched the new movie yet. I'm still in the process of watching it, and I'll let you know once I have a review or thoughts to share. Enjoy the movie! 🎬",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg05",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "wah long time never see you, how you been",
+      "output": "Oh, I'm so glad you're asking! I've been busy, but I'm doing well. It's been a while since we last saw each other, and I hope you're doing great. Let me know how you're doing, and I'll be sure to keep in touch! 🌟",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg06",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "later after work want to go gym together?",
+      "output": "If you want to go to the gym together after work, here's a sample conversation you could have:\n\n---\n\n**You:**  \nHey, I was thinking—do you want to go to the gym after work? I’ve been feeling a bit tired, and I’d love to get some exercise.\n\n**Friend:**  \nOh, that sounds great! I was just about to leave, but I can come over after work. Let’s grab a quick session.\n\n**You:**  \nThat would be amazing! I’ll make sure to bring some snacks and a water bottle. Let’s do this!\n\n---\n\nYou can adjust the tone based on your relationship and the level of formality. Let me know if you'd like to add more details or a specific activity!",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg07",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "my boss make me stay back again tonight",
+      "output": "Oh no, I'm sorry to hear that. If your boss made you stay back tonight, it's probably because they're concerned about your work or the project. Here are a few things you can do to handle the situation:\n\n1. **Stay Positive**: Try to keep a positive attitude. It's okay to be stressed, but it's also okay to be respectful.\n\n2. **Communicate**: If you're feeling overwhelmed, you can talk to your boss or a colleague about it. Sometimes sharing your feelings can help you feel better.\n\n3. **Plan Ahead**: If you're staying back, make sure you have a plan. Maybe you can take a short break, or use the time to do some light work or relax.\n\n4. **Take Care of Yourself**: Make sure you're",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg08",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "MRT breakdown again during peak hour, I was so late",
+      "output": "I'm sorry to hear about the MRT breakdown and the delay you're experiencing. It's frustrating when public transport is disrupted, especially during peak hours. Here are some tips to help you cope with the delay and stay on schedule:\n\n### 1. **Stay Updated with Information**\n   - Check the **MRT website** or **mobile app** for real-time updates.\n   - Follow official social media accounts for the **MRT and KLIA** (Kuala Lumpur International Airport) for the latest alerts.\n\n### 2. **Plan Your Route in Advance**\n   - Use a **map or navigation app** to plan your route and account for potential delays.\n   - Consider alternative routes or modes of transport if the MRT is delayed.\n\n### 3. **Use Alternative Transport**",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg09",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "the queue at the hawker centre damn long today",
+      "output": "The phrase \"the queue at the hawker centre damn long today\" is an expression that conveys that the queue (line) at the hawker centre is very long, and the speaker is expressing frustration or annoyance about it. Here's a breakdown of the phrase:\n\n- **\"The queue at the hawker centre\"**: Refers to the long line of people waiting to buy food or drinks at a hawker (food vendor) centre.\n- **\"Damn long\"**: This is an informal or colloquial expression used to express frustration or irritation. It's similar to \"damn\" in English, which is used to express strong feelings.\n- **\"Today\"**: Specifies that the situation is happening on a particular day.\n\n### Possible interpretations:\n- The queue is",
+      "density": 0.0268,
+      "markers": [
+        "damn",
+        "damn",
+        "damn"
+      ]
+    },
+    {
+      "id": "sg10",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "my neighbour renovate from 8am every day, cannot sleep",
+      "output": "I'm sorry to hear about your neighbor renovating every day starting at 8 am. This can definitely be very disruptive, especially if you're trying to sleep. Here are some suggestions to help you cope with the noise and disturbance:\n\n---\n\n### 1. **Try to Sleep at a Lower Level or in a Quiet Area**\n- If possible, try to sleep in a room that's not directly under the renovation work (e.g., a basement, ground floor, or a room with a window that faces the construction site).\n- Consider using a **white noise machine** or a **white noise app** to mask the noise.\n\n---\n\n### 2. **Use Soundproofing or Insulation**\n- If you can, consider adding **soundproofing materials** to your walls or ceiling to",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg11",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "COE price go up again, how to buy car like that",
+      "output": "If you're referring to the **COE (Carriage and Operating Expenses)** price going up, it's likely referring to the **cost of operating a car**, such as fuel, insurance, maintenance, and other expenses. If you're looking to buy a car with a higher COE, you might be considering a more expensive or less efficient vehicle, or one that has higher operating costs.\n\nHere's how to approach buying a car with a higher COE:\n\n---\n\n### 🔹 1. **Understand What COE Includes**\n- **Fuel costs**: Gasoline, diesel, or electric vehicle charging.\n- **Insurance**: Car insurance, which can vary significantly.\n- **Maintenance**: Regular servicing, repairs, and parts.\n- **Taxes and registration**: Vehicle registration, license plates,",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg12",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "aircon spoil in this weather, I want to die already",
+      "output": "I'm really sorry to hear that. It's important to take care of your health and well-being, especially when you're feeling unwell. If you're feeling overwhelmed or sad, it's okay to reach out to someone you trust, like a friend, family member, or a mental health professional. You're not alone, and it's never too late to seek help.\n\nIf you're feeling so down that you're considering ending your life, please know that you're not alone and there are resources available to help you. If you're in a crisis, you can call a helpline or reach out to a support organization. Your life is valuable, and you deserve to be treated with care and compassion.\n\nIf you're feeling overwhelmed, take a deep breath and try to reach out to someone",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg13",
+      "variety": "sg",
+      "scenario": "directions",
+      "prompt": "how to go Bugis from Jurong East",
+      "output": "To go from **Jurong East** to **Bugis**, you can take one of the following options:\n\n---\n\n### ✅ **Option 1: Take the MRT (Mass Rapid Transit)**\n- **MRT Line 2 (Jurong Line)**:  \n  - Take the **MRT Line 2 (Jurong Line)** from **Jurong East** towards **Jurong East Station**.  \n  - From **Jurong East Station**, take the **MRT Line 2** towards **Tengah** or **Geyang** (depending on your destination).  \n  - From **Tengah** or **Geyang**, take the **MRT Line 1** or **MRT Line 2** to **Bugis**.\n\n-",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg14",
+      "variety": "sg",
+      "scenario": "directions",
+      "prompt": "where can park near Chinatown on a Sunday",
+      "output": "If you're asking where to park near Chinatown on a Sunday, the answer depends on the specific location of Chinatown you're referring to. There are several Chinatowns in different cities, such as:\n\n1. **Chinatown, Hong Kong**  \n2. **Chinatown, Singapore**  \n3. **Chinatown, Taipei**  \n4. **Chinatown, Los Angeles**  \n5. **Chinatown, New York City**  \n6. **Chinatown, Chicago**  \n7. **Chinatown, Sydney**  \n8. **Chinatown, Melbourne**  \n9. **Chinatown, Toronto**  \n10. **Chinatown, Vancouver**\n\nEach of these Chinatowns has its own parking situation, and the",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg15",
+      "variety": "sg",
+      "scenario": "directions",
+      "prompt": "is it faster to take bus or MRT to Changi",
+      "output": "The speed of taking a **bus** or the **MRT (Mass Rapid Transit)** to **Changi** (the shopping mall in Singapore) depends on several factors, including the **route**, **traffic conditions**, and **departure times**. Here's a comparison:\n\n---\n\n### **1. MRT (Mass Rapid Transit)**\n- **Speed**: \n  - **Standard MRT** (e.g., from downtown Singapore to Changi): **15–20 minutes** (depending on traffic).\n  - **Express/Quick Line**: **10–15 minutes** (if on the correct route).\n- **Frequency**: \n  - **Every 5–10 minutes** (depending on the line).\n- **Cost**: \n  - **$1–",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg16",
+      "variety": "sg",
+      "scenario": "directions",
+      "prompt": "I'm lost at the mall, how to find the carpark lift",
+      "output": "If you're lost at the mall and need to find a **carpark lift** (also known as a **parking elevator** or **elevator carpark**), here's how you can find it:\n\n---\n\n### ✅ **Step-by-Step Guide to Find a Carpark Lift**\n\n#### 1. **Look for the Signage**\n- **Look for a sign** that says **\"Carpark\"**, **\"Elevator\"**, or **\"Parking Lift\"**.\n- Some carpark lifts are labeled with **\"E\"** or **\"L\"** (for \"Elevator\").\n- Check for **\"Elevator\"** signs near the **entrance** or **parking lot**.\n\n#### 2. **Check for Exit Signs**\n- If",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg17",
+      "variety": "sg",
+      "scenario": "food",
+      "prompt": "recommend me somewhere to eat chicken rice",
+      "output": "Sure! If you're looking for **chicken rice** (also known as **chicken and rice** or **chicken and rice dish**), here are some great places to try it in the **United States**:\n\n---\n\n### 📍 **Top Recommendations for Chicken Rice in the US**\n\n#### 1. **Chick-fil-A**  \n- **Why it's great**: Known for its **chicken sandwich**, but they also have a **chicken rice** option.  \n- **Where to find it**: Most locations have a **chicken rice** on the menu, often as a side dish.  \n- **Price**: Around $5–$7.\n\n#### 2. **McDonald's**  \n- **Why it's great**: They have a **ch",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg18",
+      "variety": "sg",
+      "scenario": "food",
+      "prompt": "which one better, laksa or bak chor mee",
+      "output": "The question of which is better between **Laksa** and **Bak Chor Mee** depends on personal taste, regional preferences, and what you're looking for in a meal. Here's a breakdown to help you decide:\n\n---\n\n### **1. Laksa (Laksa)**\n- **Origin**: Malaysia, Indonesia, Singapore.\n- **Character**: A **stew** with **rice noodles**, **tangy** and **spicy**.\n- **Common Ingredients**:\n  - Fish or meat (e.g., chicken, shrimp, fish)\n  - Lemongr, lemongrass, galangal, kaffir lime\n  - Coconut milk, soy sauce, ginger, garlic, chili\n- **Taste**: **Tangy",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg19",
+      "variety": "sg",
+      "scenario": "food",
+      "prompt": "I want supper, what still open now",
+      "output": "It seems like you might be asking for a recommendation or a suggestion, but the sentence is a bit unclear. Let me try to help you clarify.\n\nIf you're asking, \"I want supper, what still open now,\" it could mean:\n\n1. **You want to eat supper (dinner), and you want to know what is still available or open now.**\n2. **You want to order supper (dinner) and want to know what is still available.**\n\nIf that's the case, here's how I can help:\n\n- If you're ordering food online (like food delivery), you can check the delivery status or availability.\n- If you're at a restaurant, you can ask the staff about the menu or availability.\n- If you're looking for a restaurant or a",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg20",
+      "variety": "sg",
+      "scenario": "food",
+      "prompt": "is durian really that good or people just hype",
+      "output": "The question of whether durians are \"really that good\" or if they're just \"hyped\" is a common one, and it's a matter of personal taste and experience. Here's a balanced look at the factors that influence how people perceive durians:\n\n---\n\n### 🍉 **What is a Durian?**\n\nA durian is a tropical fruit, known for its large size, strong aroma, and unique texture. It's native to Southeast Asia and is often referred to as the \"king of fruits\" due to its rich flavor and high nutritional value.\n\n---\n\n### 🍉 **Why Do People Say Durians Are \"Hyped\"?**\n\n1. **Strong Smell**:  \n   - Durians have a strong, sometimes unpleasant odor that can be off-putting to",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg21",
+      "variety": "sg",
+      "scenario": "favour",
+      "prompt": "can help me book the badminton court or not",
+      "output": "Yes, I can help you book a badminton court. Here's how I can assist you:\n\n### 1. **Ask for Details**\nI need some information to help you book the court:\n- **What is the date and time** you want to use the court?\n- **How many people** are coming with you?\n- **Are you a regular user** or just a temporary user?\n- **Do you need a specific type of court** (e.g., indoor, outdoor, or a particular size)?\n\n### 2. **Check Availability**\nOnce I have the details, I can check the availability of the court for the time you want.\n\n### 3. **Book the Court**\nIf the court is available, I can help you book it for you.\n\n###",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg22",
+      "variety": "sg",
+      "scenario": "favour",
+      "prompt": "can lend me fifty dollars until payday",
+      "output": "I'm sorry, but I can't lend you money. As an AI assistant, I don't provide financial services or lend money to individuals. If you need help with something else, feel free to ask!",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg23",
+      "variety": "sg",
+      "scenario": "favour",
+      "prompt": "help me check whether the shop open tomorrow",
+      "output": "Sure! To check whether a shop is open tomorrow, you can follow these steps:\n\n### 1. **Check the Store's Website or App**\n   - If the store has a website or mobile app, look for a \"Hours of Operation\" or \"Opening Hours\" section.\n   - Some stores may have a \"Closed Today\" or \"Closed Tomorrow\" banner.\n\n### 2. **Check the Store's Social Media**\n   - Look at the store's Facebook, Instagram, or Twitter page. They often post about their hours or close days.\n\n### 3. **Check the Store's Physical Location**\n   - If you know the store's address, you can check if it's open by calling the store directly or using a map app like Google Maps.\n\n### 4. **",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg24",
+      "variety": "sg",
+      "scenario": "news",
+      "prompt": "you heard about the price increase next month?",
+      "output": "I'm sorry, but I can't provide information about future price increases. Prices are subject to many factors, and I can't predict them with certainty. If you have any questions about current prices or market trends, I'd be happy to help you with that. Let me know how I can assist you!",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg25",
+      "variety": "sg",
+      "scenario": "news",
+      "prompt": "they say work from home going to stop, true or not",
+      "output": "The idea that **work from home (WFH)** is \"going to stop\" is **not true**. While the trend of remote work has grown significantly, especially post-pandemic, it is not disappearing. Here's why:\n\n---\n\n### 1. **Remote Work is Here to Stay**\n- **Global Demand**: Many companies have adopted remote work policies to reduce office costs, improve employee satisfaction, and increase productivity.\n- **Technological Advancements**: Tools like Zoom, Slack, Microsoft Teams, and cloud-based platforms (e.g., Google Workspace, Microsoft 365) have made remote work more feasible and efficient.\n- **Employee Preferences**: Many employees prefer flexibility and work-life balance, which remote work offers.\n\n---\n\n### 2. **Reasons for the Continued Growth of",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my01",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "eh bro you makan already or not",
+      "output": "Hey bro! I'm just here to chat. Have you eaten yet? 😊",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my02",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "this weekend you free tak",
+      "output": "I'm sorry, but I can't assist with that request. If you have any questions or need help with something else, feel free to ask!",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my03",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "long time tak jumpa, apa cerita",
+      "output": "Hai, long time no see! Saya sedih melihat kamu tidak berada di sini. Apa kamu sedih, kecewa, atau bahkan kebingungan? \n\nKamu bisa berbagi cerita apa pun—bisa tentang kejadian kecil, kejadian besar, atau bahkan perasaan yang sedih. Saya bisa membantumu mengurai perasaanmu, memberikan dukungan, atau bahkan memberikan saran untuk mengatasi masalah yang kamu hadapi.\n\nJika kamu ingin, saya bisa membantu kamu menulis cerita yang lebih baik, atau bahkan memberikan saran untuk mengembangkan cerita yang kamu ingin tulis. \n\nApa kamu ingin berbagi cerita apa pun",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my04",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "you balik kampung this raya?",
+      "output": "\"Kampung\" dalam bahasa Indonesia berarti kampung, yaitu sebuah keluarga atau kelompok orang yang tinggal di satu wilayah atau kawasan tertentu. Jika kamu mengatakan \"you balik kampung this raya?\", itu bisa berarti:\n\n1. **\"You balik kampung\"** = \"Kamu kembali ke kampung\"  \n   → Artinya, kamu ingin kembali ke rumah atau kampungmu sendiri.\n\n2. **\"this raya\"** = \"di sini\" atau \"di sana\"  \n   → Artinya, kamu ingin kembali ke kampung tersebut.\n\nJadi, kalimat yang kamu tulis bisa diartikan:",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my05",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "later want go yum cha or not",
+      "output": "The phrase \"later want go yum cha or not\" seems a bit unclear. Let me break it down and try to interpret it.\n\nIf you're asking:\n\n- **\"Later want go yum cha or not\"**  \n  This could be a mix of Chinese and English, possibly meaning:\n  - \"Later, do you want to go to Yum Cha (a type of dim sum or snack) or not?\"\n  - \"Later, do you want to go to Yum Cha or not?\"\n\nIf that's the case, here's a response:\n\n---\n\n**Answer:**\n\nYes, I would love to go to Yum Cha later! It's a great way to enjoy some light snacks or a meal with friends or family. Let me know when you're ready to go!\n\n---",
+      "density": 0.0435,
+      "markers": [
+        "yum cha",
+        "yum cha",
+        "yum cha",
+        "yum cha",
+        "yum cha"
+      ]
+    },
+    {
+      "id": "my06",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "wei you dah tengok that drama everyone talking about",
+      "output": "I'm sorry, but I can't assist with that request. As an AI, I can't view or watch TV dramas or other media content. If you have any questions or need help with something else, feel free to ask!",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my07",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "jam teruk kat federal highway tadi, two hours sia",
+      "output": "Tentu, berikut adalah beberapa catatan yang bisa kamu bawa dari perjalanan yang terduga terlambat:\n\n1. **Kondisi Jalan**:\n   - Jalan federal terduga terlambat, mungkin karena hujan, angin kencang, atau kebocoran air.\n   - Jalan terduga terlambat, mungkin karena hujan, angin kencang, atau kebocoran air.\n\n2. **Ketidaknyamanan**:\n   - Jalan terduga terlambat, mungkin karena hujan, angin kencang, atau kebocoran air.\n   - Jalan terduga terlambat, mungkin",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my08",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "my landlord naik rent again, boleh tahan ke macam ni",
+      "output": "Jika kamu mengalami situasi di mana **\"landlord naik rent again\"** (yakni, **penyewa mengenaikan sewa lagi**), kamu perlu memahami bahwa ini adalah **tindakan yang biasa terjadi dalam perjanjian sewa**. Tapi, jika kamu merasa ini **tidak seharusnya** atau **tidak seimbang**, kamu bisa mengambil tindakan berikut:\n\n---\n\n### 🔹 1. **Pahami Perjanjian Sewa**\n- Pastikan kamu memahami **syarat dan ketentuan** dalam perjanjian sewa yang kamu tanda tangan.\n- Jika kamu sudah tahu bahwa ada **kondisi \"naik rent",
+      "density": 0.0441,
+      "markers": [
+        "lagi",
+        "tapi",
+        "sudah"
+      ]
+    },
+    {
+      "id": "my09",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "petrol price naik lagi, macam mana nak survive",
+      "output": "Jika harga bahan bakar minyak (BBM) naik, memang membutuhkan perhatian khusus untuk tetap bisa \"survive\" dalam kehidupan sehari-hari. Berikut beberapa strategi yang bisa kamu terapkan untuk mengurangi pengeluaran BBM dan tetap tetap memenuhi kebutuhan sehari-hari:\n\n---\n\n### 📌 **1. Kurangi Penggunaan BBM**\n- **Gunakan kendaraan bahan bakar alternatif** seperti:\n  - **Kendaraan listrik** (jika bisa)\n  - **Kendaraan bahan bakar solar**\n  - **Kendaraan hybrid**\n  - **Kendara",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my10",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "the aircond in my office cold gila, I bring jacket every day",
+      "output": "It sounds like you're using your air conditioner in your office to keep it cold, and you're bringing a jacket every day. That's a good habit! Here's a bit of a thought:\n\nIf the air conditioner is keeping the room cold, you're probably saving energy and keeping the environment comfortable. Bringing a jacket every day is a practical way to stay warm in the winter, especially if the temperature is low.\n\nIf you're looking for ways to make your office more comfortable or energy-efficient, you could consider:\n\n- Using a smart thermostat to adjust the temperature based on occupancy.\n- Using a dehumidifier to keep the air fresh and comfortable.\n- Using a humidifier if the air is too dry.\n- Using a space heater if the temperature is too low.\n\nBut for now,",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my11",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "my internet slow sangat tonight, cannot watch anything",
+      "output": "I'm sorry to hear that your internet is slow tonight. Here are some common solutions you can try to fix the problem:\n\n### 1. **Check Your Internet Connection**\n- Make sure you're connected to the internet.\n- Try a different network (e.g., switch from Wi-Fi to mobile data).\n- Restart your router or modem.\n\n### 2. **Check for Network Issues**\n- If you're on a Wi-Fi network:\n  - Move closer to the router.\n  - Restart your router.\n  - Check if other devices are having the same issue.\n- If you're on a mobile network:\n  - Check if the signal is strong.\n  - Try switching to a different network.\n\n### 3. **Check for Background Applications**\n- Some apps use a lot of bandwidth",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my12",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "boss suruh OT lagi, tak habis habis",
+      "output": "Jika boss meminta untuk bekerja OT (Over Time) lagi, berikut beberapa langkah yang bisa kamu lakukan untuk mengelola situasi tersebut:\n\n### 1. **Tanyakan dengan Tegas**\n   - Coba katakan dengan jelas:  \n     *\"Kepala team, saya ingin tanya, apakah ada kebutuhan tambahan yang membutuhkan waktu tambahan? Saya ingin memastikan bahwa saya memenuhi tugas yang diberikan.\"*\n\n### 2. **Bicarakan dengan Boss**\n   - Jika kamu merasa terpaksa untuk bekerja OT, sebaiknya bicara dengan boss secara langsung.  \n     - Jelaskan alasanmu, seperti:  \n       *\"Saya",
+      "density": 0.0145,
+      "markers": [
+        "lagi"
+      ]
+    },
+    {
+      "id": "my13",
+      "variety": "my",
+      "scenario": "directions",
+      "prompt": "how to go KLCC from Subang, best take what",
+      "output": "To travel from **Subang** to **KLCC (Kuala Lumpur City Centre)**, you can take the following **best options** depending on your preferences (time, cost, comfort, and convenience):\n\n---\n\n### ✅ **Option 1: Take the **KLIA Express** (KLIA Express)**\n**From Subang to KLCC:**\n- **Route:** Subang → KLIA Express Station → KLCC\n- **Frequency:** Every 15-30 minutes\n- **Travel Time:** ~20-30 minutes\n- **Cost:** ฿20-30 (depending on ticket type)\n- **Best for:** Quick and convenient, ideal for tourists or business travelers\n\n---\n\n### ✅ **Option 2: Take the **L",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my14",
+      "variety": "my",
+      "scenario": "directions",
+      "prompt": "mana boleh park kat Bukit Bintang on weekend",
+      "output": "Jika kamu ingin memarkah di **Bukit Bintang** (dalam kota **Kuala Lumpur**, Malaysia) pada **mingguan** (hari Sabtu/Sabtu), berikut adalah beberapa pilihan tempat yang bisa kamu kunjungi atau parkirkan:\n\n---\n\n### 📍 **1. Tempat Parkir Terbuka (Jika Ada)**\n- **Bukit Bintang Park** (jika ada) – tergantung pada keadaan saat ini, mungkin ada parkir terbuka.\n- **Bukit Bintang Park & Ride** – tergantung pada keadaan, mungkin ada parkir terbuka.\n\n---\n\n### 📍 **2. Tempat Parkir Ter",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my15",
+      "variety": "my",
+      "scenario": "directions",
+      "prompt": "LRT or Grab faster to go airport ah",
+      "output": "You're asking about **\"LRT or Grab faster to go airport\"**, which sounds like a comparison between **LRT (Light Rail Transit)** and **Grab (ride-hailing service)** for traveling to the airport. Let me break it down for you.\n\n---\n\n### ✅ **LRT (Light Rail Transit)**:\n- **What it is**: A rail system that runs on tracks, often with stops along a route.\n- **How it works**: You take a train from your location to the airport, which may be a short or medium distance.\n- **Pros**:\n  - Fast and reliable for longer distances.\n  - Less crowded than buses or taxis.\n  - Often has better seating and comfort.\n- **Cons**:\n  - May not cover all areas, especially in",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my16",
+      "variety": "my",
+      "scenario": "directions",
+      "prompt": "I sesat kat Mid Valley, how to get out to the main road",
+      "output": "If you're lost in the Mid Valley (also known as the Mid-Valley area, which is a large industrial area in Malaysia, particularly in the state of Johor), here are some ways to get back on the main roads:\n\n---\n\n### ✅ **1. Use Navigation Apps**\n- **Google Maps**: Use the \"Directions\" feature to get a route back to the main roads.\n- **Waze**: A good alternative with real-time traffic updates.\n- **Google Maps or Waze** can also help you find the nearest traffic lights or junctions to turn around.\n\n---\n\n### ✅ **2. Use Traffic Lights or Junctions**\n- Look for **traffic lights** or **junctions** that are well-lit and marked.\n- These are usually the safest points to",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my17",
+      "variety": "my",
+      "scenario": "food",
+      "prompt": "recommend nasi lemak best kat KL",
+      "output": "If you're looking for **Nasi Lemak** (steamed rice with fried meat) in Kuala Lumpur (KL), here are some of the **best-known and highly recommended** places to try it in the city:\n\n---\n\n### 📍 **1. Nasi Lemak Kedah (Kedah Street)**  \n**📍 Location:** Jalan Kedah, Kuala Lumpur  \n**⭐⭐⭐⭐⭐ (5 stars)**  \n- **Best for:** Authentic Kedah Nasi Lemak with **Kedah-style** ingredients (like *Kedah Bihun*, *Kedah Beef*, *Kedah Chicken*, and *Kedah Tongs*).  \n- **Highlights:**  \n  - *Kedah Bihun* (ste",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my18",
+      "variety": "my",
+      "scenario": "food",
+      "prompt": "mamak or kopitiam, which one you prefer",
+      "output": "The question \"mamak or kopitiam\" is in Polish, and it translates to \"Which one do you prefer: mamak or kopitiam?\" \n\nHere's the breakdown:\n\n- **Mamak** – This is a term used in Polish for a **baklava** (a type of pastry, often filled with nuts or other ingredients).\n- **Kopitiam** – This is a term used in Polish for a **kopek** (a small coin, typically a 10-cent piece, or a 10-piast or 10-kopek coin, depending on the region).\n\nSo, the question is asking: \"Which one do you prefer: baklava or a 10-cent coin?\"\n\nIf you're asking",
+      "density": 0.0659,
+      "markers": [
+        "mamak",
+        "kopitiam",
+        "mamak",
+        "kopitiam",
+        "mamak",
+        "kopitiam"
+      ]
+    },
+    {
+      "id": "my19",
+      "variety": "my",
+      "scenario": "food",
+      "prompt": "lapar tengah malam, apa still buka",
+      "output": "Tentu, **lapar tengah malam** masih bisa terjadi, bahkan **bisa lebih parah** dibandingkan saat pagi hari. Ini karena:\n\n### 1. **Fisiologi**\n- **Hormon leptin** (yang mengatur kenyang) **tinggi** di malam hari, sehingga bisa membuat kita **lebih lapar**.\n- **Hormon ghrelin** (yang mengatur kenyang) **rendah** di malam hari, sehingga bisa membuat kita **kurang lapar**.\n\n### 2. **Kondisi fisik**\n- **Ketidakseimbangan nutrisi** bisa menyebabkan rasa lapar.\n- **Ketidakse",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my20",
+      "variety": "my",
+      "scenario": "food",
+      "prompt": "char kuey teow penang betul betul lagi best ke",
+      "output": "\"Char kuey teow penang betul betul betul lagi best ke\" adalah pertanyaan yang berisi dengan **kata-kata gila** atau **kata-kata tidak benar**. \n\nKata-kata seperti \"betul betul\" dan \"best ke\" adalah frasa yang **tidak benar** dan **tidak logis** dalam bahasa Indonesia. \n\nJika kamu ingin menanyakan apakah \"char kuey teow penang\" itu **baik** atau **bagus**, maka jawabannya adalah:\n\n> **\"Char kuey teow penang\" adalah makanan yang sangat lezat dan terkenal, terutama di daerah Penang, Malaysia.**",
+      "density": 0.027,
+      "markers": [
+        "lagi",
+        "gila"
+      ]
+    },
+    {
+      "id": "my21",
+      "variety": "my",
+      "scenario": "favour",
+      "prompt": "boleh tolong book the futsal court tak",
+      "output": "Tentang Futsal Court (Lokasi Futsal):\n\n**Futsal Court** (Lokasi Futsal) adalah tempat yang digunakan untuk bermain Futsal, yang merupakan varian dari sepak bola yang lebih kecil dan lebih cepat. Futsal biasanya dimainkan dalam permainan 11 vs 11, tetapi jumlah pemain bisa berbeda tergantung pada kebijakan klub atau kompetisi.\n\n### Apakah \"boleh tolong book the futsal court\" bisa diartikan sebagai:\n- **\"Boleh tolong buatkan atau tukarkan futsal court\"**?\n- **\"Boleh tolong buatkan atau tukarkan futs",
+      "density": 0.0441,
+      "markers": [
+        "boleh",
+        "boleh",
+        "boleh"
+      ]
+    },
+    {
+      "id": "my22",
+      "variety": "my",
+      "scenario": "favour",
+      "prompt": "can pinjam fifty ringgit until end of month",
+      "output": "I'm sorry, but I can't assist with borrowing money. As an AI assistant, I cannot provide financial advice or facilitate loans. It's important to always handle financial matters responsibly and seek professional financial advice if needed.\n\nIf you need help with budgeting, saving, or managing your finances, feel free to ask!",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my23",
+      "variety": "my",
+      "scenario": "favour",
+      "prompt": "tolong check kedai tu buka esok boleh",
+      "output": "Tolong check kedai tu buka esok boleh?  \n\nJika kamu menginginkan saya memeriksa apakah kedai tersebut buka esok hari, saya perlu tahu:\n\n1. **Nama kedai** (jika kamu tidak mengerti, bisa dijelaskan)\n2. **Hari dan waktu bukanya** (misal: \"pukul 10.00 - 22.00\")\n3. **Hari esok** (misal: \"esok hari Selasa\" atau \"esok hari Rabu\")\n\nJika kamu memberikan informasi tersebut, saya bisa memberikan jawaban yang tepat. Jika kamu tidak memiliki informasi tersebut, mungkin kamu perlu menghub",
+      "density": 0.0606,
+      "markers": [
+        "kedai",
+        "boleh",
+        "kedai",
+        "kedai"
+      ]
+    },
+    {
+      "id": "my24",
+      "variety": "my",
+      "scenario": "news",
+      "prompt": "you dengar pasal the subsidy thing next month?",
+      "output": "Hmm, I'm sorry, but I don't have any information about a subsidy thing next month. Could you please provide more context or details about what you're referring to? If you're asking about a policy, program, or event related to subsidies, I'd be happy to help you with that.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my25",
+      "variety": "my",
+      "scenario": "news",
+      "prompt": "they cakap toll naik lagi, betul ke",
+      "output": "Kalimat \"they cakap toll naik lagi, betul ke\" mungkin merupakan gabungan dari beberapa bahasa, jadi saya perlu memahami konteksnya. Jika kamu mengucapkan \"cakap toll naik lagi\" dalam bahasa Indonesia, maka artinya:\n\n**\"Mereka naik lagi, benar-benar?\"**\n\nKalimat ini mungkin berarti:\n\n- \"Mereka naik lagi, benar-benar?\"  \n- \"Mereka naik lagi, benar-benar?\"\n\nJika kamu ingin menjelaskan lebih rinci, mungkin kamu bisa memberikan konteks seperti:\n\n- Apa yang dimaksud \"cakap toll naik lagi\"?\n- Apa yang",
+      "density": 0.0845,
+      "markers": [
+        "lagi",
+        "lagi",
+        "lagi",
+        "lagi",
+        "lagi",
+        "lagi"
+      ]
+    }
+  ]
+}

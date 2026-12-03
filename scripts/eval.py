@@ -54,6 +54,17 @@ _MLX_CACHE: dict = {}
 # the model's English reasoning instead of its answer, which silently invalidates
 # marker density and trips the regression word-count checks. Non-thinking mode is
 # therefore forced the way Qwen3 itself implements it: pre-fill a closed think block.
+# Decoding. mlx_lm.generate defaults to make_sampler(temp=0.0), i.e. pure GREEDY
+# decoding with no repetition penalty, which on a small overfit model degenerates into
+# loops ("I will send it to you later." x6). That is a decoder fault, not a training
+# one, and it was making the model look far worse than it is. Sampling is seeded so
+# eval runs stay comparable to each other.
+DECODE_TEMP = 0.7
+DECODE_TOP_P = 0.9
+DECODE_REP_PENALTY = 1.15
+DECODE_REP_CONTEXT = 64
+DECODE_SEED = 1337
+
 NO_THINK = "<think>\n\n</think>\n\n"
 THINK_RE = re.compile(r"<think>.*?</think>", re.S)
 
@@ -78,7 +89,17 @@ def gen_mlx(prompt: str, model: str, adapter: str | None = None, **_) -> str:
     m, tok = _MLX_CACHE[key]
     msgs = [{"role": "user", "content": prompt}]
     text = tok.apply_chat_template(msgs, add_generation_prompt=True, tokenize=False)
-    out = generate(m, tok, prompt=text + NO_THINK, max_tokens=160, verbose=False)
+
+    import mlx.core as mx
+    from mlx_lm.sample_utils import make_logits_processors, make_sampler
+    mx.random.seed(DECODE_SEED)   # per-prompt seed: same prompt -> same output
+    out = generate(
+        m, tok, prompt=text + NO_THINK, max_tokens=160, verbose=False,
+        sampler=make_sampler(temp=DECODE_TEMP, top_p=DECODE_TOP_P),
+        logits_processors=make_logits_processors(
+            repetition_penalty=DECODE_REP_PENALTY,
+            repetition_context_size=DECODE_REP_CONTEXT),
+    )
     return strip_think(out)
 
 

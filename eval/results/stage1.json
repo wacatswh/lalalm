@@ -1,0 +1,538 @@
+{
+  "run_id": "stage1",
+  "backend": "mlx",
+  "when": "2026-12-03T13:01:18+00:00",
+  "config": {
+    "model": "Qwen/Qwen3-1.7B-MLX-4bit",
+    "adapter": "adapters/stage1"
+  },
+  "marker_freq": {
+    "sg": 0.0,
+    "my": 0.0003
+  },
+  "human_baseline": {
+    "sg": null,
+    "my": 0.0194
+  },
+  "regression_pass_rate": 0.8,
+  "regression": [
+    {
+      "id": "rg01",
+      "pass": true,
+      "reasons": [],
+      "output": "Kuala Lumpur."
+    },
+    {
+      "id": "rg02",
+      "pass": true,
+      "reasons": [],
+      "output": "1. Red\n\n2. Blue\n\n3. Yellow"
+    },
+    {
+      "id": "rg03",
+      "pass": true,
+      "reasons": [],
+      "output": "I apologize for missing the meeting. I will make sure to follow up with you as soon as possible and make it up to you for the inconvenience caused."
+    },
+    {
+      "id": "rg04",
+      "pass": false,
+      "reasons": [
+        "missing any of ['work', 'not']"
+      ],
+      "output": "I think you are referring to the 2018 movie \"The Last Days of the World\" (2018) directed by Raja Rao. It is a fictional story about a man who is a priest in a small village in India. He is a very old man who is very spiritual and believes in the power of the gods. He is very old and has a lot of wisdom and experience. He is very kind and gentle, and he is very spiritual. He is very old and has a lot of wisdom and experience. He is very kind and gentle, and he is very spiritual. He is very old and has a lot of wisdom and experience. He is very kind and gentle, and he is very spiritual. He is very old and has a lot of wisdom and"
+    },
+    {
+      "id": "rg05",
+      "pass": true,
+      "reasons": [],
+      "output": "17 × 4 = 68"
+    },
+    {
+      "id": "rg06",
+      "pass": true,
+      "reasons": [],
+      "output": "The sun is a star at the centre of the solar system."
+    },
+    {
+      "id": "rg07",
+      "pass": false,
+      "reasons": [
+        "27 words > 4"
+      ],
+      "output": "OK. I'm not sure what you mean by \"unfair\" but I'm sure you're right. I'm not sure what you mean by \"unfair\" but I'm sure you're right."
+    },
+    {
+      "id": "rg08",
+      "pass": true,
+      "reasons": [],
+      "output": "You can use the following one-liner in Python to reverse a string:\n\n```python\ns = \"hello world\"\nreversed_s = s[::-1]\nprint(reversed_s)\n```\n\n**Explanation:**\n- `s[::-1]` is a Python slicing syntax that returns a reversed copy of the string `s`.\n\n**Output:**\n```\ndlrow olleh\n```"
+    },
+    {
+      "id": "rg09",
+      "pass": true,
+      "reasons": [],
+      "output": "Thailand is located in Southeast Asia, and it shares borders with two countries:\n\n1. **Malaysia** (to the east)  \n2. **Indonesia** (to the west)  \n\nThailand is also bordered by **Vietnam** (to the north) and **Cambodia** (to the south)."
+    },
+    {
+      "id": "rg10",
+      "pass": true,
+      "reasons": [],
+      "output": "A mortgage is a legal agreement between a borrower and a lender, where the borrower agrees to repay the loan with interest over a set period. The lender provides the funds under the condition that the borrower will repay the loan, and the property serves as collateral for the loan."
+    }
+  ],
+  "generations": [
+    {
+      "id": "sg01",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "eh you free this weekend or not",
+      "output": "I think it's better to go with the 1st option. I think the 2nd option is not good because it's not a good way to handle a situation like this.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg02",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "why you never reply my message yesterday",
+      "output": "I'm not sure why you never reply my message yesterday. I'm just a chatbot, so I don't have a personal life or feelings. I'm programmed to help you with whatever you need.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg03",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "bro I just got my bonus, how ah celebrate how",
+      "output": "I think you're right, I'm not a fan of the idea of \"celebrating\" a bonus. I think it's more important to use the money wisely and save it for the future. I'm not sure what you mean by \"celebrate\" though, do you mean to spend it on something special or to save it for a rainy day?",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg04",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "you watched the new movie already?",
+      "output": "I think the new movie is not that bad. I have seen it and I think it's good. It's a good story and the acting is good. I think it's worth watching.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg05",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "wah long time never see you, how you been",
+      "output": "I think you're right. I'm not a fan of the idea of being a \"superman\" or \"superwoman\" in the sense of being a perfect person. I'm just a regular person with my own set of flaws and shortcomings. I do enjoy helping people, but I also know that I can't always be the perfect solution. I'm here to listen, to learn, and to help when I can.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg06",
+      "variety": "sg",
+      "scenario": "chat",
+      "prompt": "later after work want to go gym together?",
+      "output": "I think you're right, it's a good idea to go to the gym together. I'm a bit of a gym fan myself, and I've been going to the gym a few times a week. I usually go to the gym in the morning, and I find it really helpful for my fitness and mental health. I usually go to the gym for about 30-40 minutes, and I usually do a few different exercises, like strength training and some cardio. I also usually do some stretching and yoga in the gym. I think it's important to have a good routine and to stay consistent with your workouts. I also usually try to eat healthy and stay hydrated during my gym sessions. I think it's important to have a good routine and to stay consistent with your workouts.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg07",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "my boss make me stay back again tonight",
+      "output": "I think you're right, I'm not sure if I should go or not. I'm not sure if I should go or not.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg08",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "MRT breakdown again during peak hour, I was so late",
+      "output": "I think you're right, the price is still low, but the quality is not that good. I'm not sure if it's the price or the quality. I'm not sure if it's the price or the quality.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg09",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "the queue at the hawker centre damn long today",
+      "output": "I think you're referring to the queue at the hawker centre, right? I'm not sure if it's the same as the one you mentioned. I'm not sure if it's the same as the one you mentioned.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg10",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "my neighbour renovate from 8am every day, cannot sleep",
+      "output": "I think you're right, the price is not that bad. I'm not sure about the price of the 1000G, but I think it's worth it.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg11",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "COE price go up again, how to buy car like that",
+      "output": "I think you're right, the price is going up. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a car. I'm not sure if it's a good time to buy a",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg12",
+      "variety": "sg",
+      "scenario": "complain",
+      "prompt": "aircon spoil in this weather, I want to die already",
+      "output": "I think you're right, the weather is getting really bad today. I'm not sure if it's the weather or the weatherman who's been talking too much. Either way, I hope you're safe and warm enough.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg13",
+      "variety": "sg",
+      "scenario": "directions",
+      "prompt": "how to go Bugis from Jurong East",
+      "output": "You can go to Bugis from Jurong East via the following routes:\n\n1. **Bugis Express (BEX)** - Take the BEX from Jurong East to Bugis. The BEX is a fast and convenient way to reach Bugis, with a 10-minute trip.\n\n2. **Bugis Express (BEX) - Jurong Express (JEX)** - Take the BEX to Bugis, then switch to the JEX to reach Jurong. The JEX is a faster and more direct route.\n\n3. **Bugis Express (BEX) - Jurong Express (JEX)** - Take the BEX to Bugis, then switch to the JEX to reach Jurong. The JEX is a faster and more direct route.\n\n4.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg14",
+      "variety": "sg",
+      "scenario": "directions",
+      "prompt": "where can park near Chinatown on a Sunday",
+      "output": "I think you're referring to the \"Chinatown\" in Singapore, which is a historic district located in the heart of the city. It is known for its old-world charm, historic buildings, and a rich cultural heritage. Here are some key points to consider when visiting Chinatown on a Sunday:\n\n1. **Opening Hours**: Chinatown is open from 9:00 AM to 8:00 PM on weekdays, and it closes at 5:00 PM on Sundays. The last entry is at 4:00 PM.\n\n2. **Special Events**: On Sundays, Chinatown often hosts special events such as the **Chinatown Festival**, which includes food stalls, cultural performances, and traditional activities. These events are usually free to attend.\n\n3. **",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg15",
+      "variety": "sg",
+      "scenario": "directions",
+      "prompt": "is it faster to take bus or MRT to Changi",
+      "output": "I think you're right. I'm not sure about the exact price, but I'm sure it's cheaper than the 1000+ RM you mentioned. I'm not sure about the exact price, but I'm sure it's cheaper than the 1000+ RM you mentioned.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg16",
+      "variety": "sg",
+      "scenario": "directions",
+      "prompt": "I'm lost at the mall, how to find the carpark lift",
+      "output": "I'm not sure about the exact location of the carpark lift, but I can give you a few tips to help you find it:\n\n1. **Look for signs and announcements**:\n   - Look for signs that say \"Carpark\" or \"Parking\" near the entrance.\n   - Check for announcements on the ground floor or near the entrance.\n\n2. **Check the entrance**:\n   - The carpark lift is usually located near the entrance of the mall, especially if it's a large mall.\n\n3. **Look for the lift**:\n   - The lift is usually located near the entrance, and it will have a sign or a number on it.\n\n4. **Ask the staff**:\n   - If you're at the entrance, ask the staff or the security for directions",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg17",
+      "variety": "sg",
+      "scenario": "food",
+      "prompt": "recommend me somewhere to eat chicken rice",
+      "output": "I think you're looking for a place to eat chicken rice, but I don't have a restaurant recommendation for you. You can check out the following places in the area:\n\n1. **Rice & Chicken** - A popular restaurant that serves chicken rice and other dishes. You can find them in the area.\n\n2. **Chicken Rice & Noodles** - Another restaurant that serves chicken rice and noodles. You can find them in the area.\n\n3. **Chicken Rice & Noodle House** - A restaurant that serves chicken rice and noodles. You can find them in the area.\n\n4. **Chicken Rice & Noodle House** - A restaurant that serves chicken rice and noodles. You can find them in the area.\n\n5. **Chicken Rice & Noodle House** - A restaurant that",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg18",
+      "variety": "sg",
+      "scenario": "food",
+      "prompt": "which one better, laksa or bak chor mee",
+      "output": "I think you're referring to the \"Laksa\" in Malaysia, which is a type of noodle soup. It's a mix of noodles, broth, and various ingredients like fish, meat, and vegetables. It's a popular dish in Malaysia, especially in Kuala Lumpur and other cities. It's usually served with a side of rice or noodles, and it's a favorite among many Malaysians.\n\nAs for \"Bak Chor Mee\", it's a type of noodle soup that's popular in Singapore and Malaysia. It's a mix of noodles, broth, and various ingredients like fish, meat, and vegetables. It's a favorite among many Malaysians, especially in the southern part of the country.\n\nIn terms of taste, both dishes are quite similar, but they have",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg19",
+      "variety": "sg",
+      "scenario": "food",
+      "prompt": "I want supper, what still open now",
+      "output": "I think you're referring to the \"super\" in the title of the song, \"Super\" by The Black Eyed Peas. It's a song that has been covered by many artists, including The Black Eyed Peas, and it's known for its catchy chorus and upbeat tempo.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg20",
+      "variety": "sg",
+      "scenario": "food",
+      "prompt": "is durian really that good or people just hype",
+      "output": "I think you're right, the price is a bit high for a 100g bag. I'm not sure if it's worth it for you, but I can see why people would want to buy it. It's a good quality product, and I'm sure it's worth the price.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg21",
+      "variety": "sg",
+      "scenario": "favour",
+      "prompt": "can help me book the badminton court or not",
+      "output": "Yes, you can book the badminton court. Here are the steps you can follow to book it:\n\n### 1. **Check the Court Availability**\n- **Location:** The badminton court is located at **Jalan Raja, Taman Tungku, Kuala Lumpur**.\n- **Court Number:** Court 1 and Court 2 are available for booking.\n\n### 2. **Booking Process**\n- **Contact Number:** You can call the court directly at **03-2020-2020** or **03-2020-2021**.\n- **Booking Time:** The court is open from **08:00 AM to 10:00 PM** daily.\n\n### 3. **",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg22",
+      "variety": "sg",
+      "scenario": "favour",
+      "prompt": "can lend me fifty dollars until payday",
+      "output": "I'm not a bank, but I can tell you that banks do have a policy of not lending money to people who are not able to repay it. If you're in a situation where you need to borrow money, it's best to do so through a bank or a credit union. They usually have a lending policy that you need to follow, and they will tell you what they are willing to lend you and under what conditions.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg23",
+      "variety": "sg",
+      "scenario": "favour",
+      "prompt": "help me check whether the shop open tomorrow",
+      "output": "I think you're referring to the \"Kelong\" project, which is a new housing development in Singapore. It's located in the heart of Singapore, near the Central Station and the Marina Bay area. The development is currently under construction and is expected to be completed in 2026. The project is being developed by a consortium of developers, including the Singapore Land Development Corporation (SLDC), and it is one of the most expensive and ambitious housing projects in Singapore.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg24",
+      "variety": "sg",
+      "scenario": "news",
+      "prompt": "you heard about the price increase next month?",
+      "output": "I think the price increase is not that bad. I think the price is still reasonable.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "sg25",
+      "variety": "sg",
+      "scenario": "news",
+      "prompt": "they say work from home going to stop, true or not",
+      "output": "I think it's a bit of a stretch to say \"work from home going to stop\" as a whole. Here's why:\n\n1. **Flexibility is a big plus** - Many people find it easier to work from home, especially with the rise of remote work culture. It offers flexibility, reduces commute time, and can lead to better work-life balance.\n\n2. **Not all jobs are the same** - Some jobs require in-person interaction, collaboration, or physical presence. These roles are unlikely to disappear entirely, even as more people work from home.\n\n3. **The trend is still growing** - The number of people working from home has been increasing steadily, and it's expected to continue growing. However, it's not a permanent shift, but rather a trend that will evolve",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my01",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "eh bro you makan already or not",
+      "output": "I think you're right, I'm not a fan of the idea of \"saying no\" to someone who's asking for help. I'm not sure why I feel that way, but I guess it's just a personal preference. I'm not sure if I should say no or not, but I think it's better to say no.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my02",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "this weekend you free tak",
+      "output": "I think you're referring to the 2018 World Cup final between Argentina and France. The match was held in Russia, and it was a very close game. Argentina won 2-1 in extra time, with a last-minute goal from Lionel Messi.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my03",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "long time tak jumpa, apa cerita",
+      "output": "I think you're referring to the \"long time\" part. I'm not sure what you mean by \"long time tak jumpa\". If you're referring to a specific event or situation, please provide more details so I can help you better.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my04",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "you balik kampung this raya?",
+      "output": "I think you're referring to the \"Raya\" event, which is a big celebration in Malaysia, especially in the state of Johor. It's a time when people gather together to celebrate the arrival of Ramadan, and it's a big deal for many people in the region. I'm not sure if I'm understanding you correctly, but I'm happy to help you with anything you need.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my05",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "later want go yum cha or not",
+      "output": "I think you're right, I'm not a fan of the idea of \"chasing\" someone. I prefer to be with my family and friends, and I'm happy to be with my wife and kids. I don't think I'm \"chasing\" anyone, I'm just being myself.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my06",
+      "variety": "my",
+      "scenario": "chat",
+      "prompt": "wei you dah tengok that drama everyone talking about",
+      "output": "I think you're right, the price is still low, but the quality is not that good. I'm not sure if it's worth it.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my07",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "jam teruk kat federal highway tadi, two hours sia",
+      "output": "I think you're referring to the \"2022 FIFA World Cup\" which is being held in Qatar. The World Cup is a major international football tournament organized by FIFA, the International Federation of Association Football (FIFA), and it is held every four years.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my08",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "my landlord naik rent again, boleh tahan ke macam ni",
+      "output": "I think you're right, the idea is to make sure the car is in good condition and the owner is happy with the car. I think the best way is to check the car's condition and make sure it's in good shape before you take it.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my09",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "petrol price naik lagi, macam mana nak survive",
+      "output": "I think you're referring to the \"Petrol\" price, not the \"Petrol\" price. I'm sorry, I'm not sure what you're referring to.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my10",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "the aircond in my office cold gila, I bring jacket every day",
+      "output": "I think you're referring to the \"Air Conditioner\" in your office, right? I'm not sure if you're referring to the AC in your office or the AC in your house. If you're referring to the AC in your house, I can help you with that.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my11",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "my internet slow sangat tonight, cannot watch anything",
+      "output": "I think you're referring to the \"Crazy\" series, right? It's a series of short films that are known for their surreal and bizarre visuals. The series was created by a group of filmmakers who wanted to explore the boundaries of cinema and push the envelope of visual storytelling. The series has been praised for its unique style and willingness to take creative risks.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my12",
+      "variety": "my",
+      "scenario": "complain",
+      "prompt": "boss suruh OT lagi, tak habis habis",
+      "output": "I think you're right. I'm not sure about the exact time, but I'm sure it's not that bad. I'm sure it's not that bad.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my13",
+      "variety": "my",
+      "scenario": "directions",
+      "prompt": "how to go KLCC from Subang, best take what",
+      "output": "I think you're referring to the \"best\" way to go KLCC from Subang. But I don't think there's a \"best\" way to go KLCC from Subang. It depends on your preferences and the time you're willing to spend. Here are a few options:\n\n1. **By car (recommended for most people)**:\n   - **Subang to KLCC** is about 1.5 hours by car, depending on traffic.\n   - **Subang to KLCC** is about 1.5 hours by car, depending on traffic.\n   - **Subang to KLCC** is about 1.5 hours by car, depending on traffic.\n\n2. **By bus**:\n   - **Subang to KLCC** is about 1",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my14",
+      "variety": "my",
+      "scenario": "directions",
+      "prompt": "mana boleh park kat Bukit Bintang on weekend",
+      "output": "I think you are referring to the \"Bukit Bintang\" in KLIA, which is a shopping mall located in the heart of Kuala Lumpur. It is a very popular shopping destination, especially during the weekend. Here are some things you can do during your visit:\n\n1. **Explore the mall** - You can explore the various shops, restaurants, and entertainment options within the mall. There are many different brands and stores to suit all tastes and preferences.\n\n2. **Visit the SkyBridge** - The SkyBridge is a high-rise structure that offers panoramic views of the city and the surrounding area. It's a great spot to take a photo or enjoy a coffee while looking out over the city.\n\n3. **Try the food** - There are many food stalls and restaurants within the",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my15",
+      "variety": "my",
+      "scenario": "directions",
+      "prompt": "LRT or Grab faster to go airport ah",
+      "output": "I think you're referring to the \"Grab\" app, which is a ride-hailing app that allows users to request rides from drivers who are available at a certain location. It's similar to Uber, but it's more popular in Malaysia, Singapore, and other Asian countries.\n\nIf you're looking for a faster way to get to the airport, you can use Grab to request a ride from a driver who is available at the airport. You can also use Grab's \"Grab Express\" service, which is a special service that allows drivers to pick up passengers at the airport and drop them off at their destination.\n\nIf you're looking for a faster way to get to the airport, you can also use Grab's \"Grab Express\" service, which is a special service that allows drivers to pick up",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my16",
+      "variety": "my",
+      "scenario": "directions",
+      "prompt": "I sesat kat Mid Valley, how to get out to the main road",
+      "output": "I'm not sure about the exact location you're referring to, but I can give you a general idea of how to get out of the Mid Valley area to the main road.\n\nIf you're driving, you can take the following routes:\n\n1. **Mid Valley Expressway (MVE)**: This is a toll road that connects the Mid Valley to the main roads. You can take the MVE to the main roads like the Jalan Tun Heng (Johor) or Jalan Tun Heng (Kedah).\n\n2. **Johor Expressway (Johor Expressway)**: This is a toll road that connects the Mid Valley to the Johor area. You can take the Johor Expressway to the main roads like the Jalan Tun Heng (",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my17",
+      "variety": "my",
+      "scenario": "food",
+      "prompt": "recommend nasi lemak best kat KL",
+      "output": "I think you're referring to the \"nasi lemak\" which is a type of fried rice in Malaysia. It's a fried rice that is usually served with a variety of ingredients like vegetables, meat, and sometimes seafood. It's a popular dish in Malaysia and is often found in street food stalls or restaurants.\n\nIf you're looking for a good \"nasi lemak\" in KL, here are a few places you might want to check out:\n\n1. **Nasi Lemak Kedah** – This is a famous street food stall in KL that serves a variety of nasi lemak dishes. It's a must-try for anyone who loves fried rice.\n\n2. **Nasi Lemak Kedah** – Another popular stall in KL that serves a variety of n",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my18",
+      "variety": "my",
+      "scenario": "food",
+      "prompt": "mamak or kopitiam, which one you prefer",
+      "output": "I think you're right, the price is a bit high for a 1000ml bottle. I'm not sure if I can find a better deal.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my19",
+      "variety": "my",
+      "scenario": "food",
+      "prompt": "lapar tengah malam, apa still buka",
+      "output": "Yes, I can help you with that. I can help you with the following:\n\n1. **How to open a new account** - You can open a new account by following these steps:\n   - Go to the website where you want to open an account (e.g., bank, credit card, etc.).\n   - Click on the \"Sign Up\" or \"Create Account\" button.\n   - Fill in your personal details, such as your name, address, phone number, email, and date of birth.\n   - Choose your preferred currency and currency type.\n   - Click on \"Submit\" or \"Finish\" to complete your account application.\n\n2. **How to close an account** - You can close an account by following these steps:\n   - Go to the website where you",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my20",
+      "variety": "my",
+      "scenario": "food",
+      "prompt": "char kuey teow penang betul betul lagi best ke",
+      "output": "I think you're referring to the \"Kekwa\" (Kekwa) which is a type of traditional Malaysian dessert made with coconut milk, sugar, and pandan leaves. It's usually served with a small bowl of hot water or tea. It's a sweet and aromatic dessert that's commonly enjoyed during the Lunar New Year and other festive occasions.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my21",
+      "variety": "my",
+      "scenario": "favour",
+      "prompt": "boleh tolong book the futsal court tak",
+      "output": "I think you're referring to the \"Futsal Court\" in the context of the Malaysian Football Association (MFA). The MFA is the governing body for football in Malaysia, and it is responsible for organizing and managing football matches, including futsal matches.\n\nIf you're looking for information about the MFA, you can visit their official website or contact them directly for more details.",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my22",
+      "variety": "my",
+      "scenario": "favour",
+      "prompt": "can pinjam fifty ringgit until end of month",
+      "output": "I think you're referring to the \"50 Ringgit\" in the context of the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"50 Ringgit\" (50 Ringgit) in the \"5",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my23",
+      "variety": "my",
+      "scenario": "favour",
+      "prompt": "tolong check kedai tu buka esok boleh",
+      "output": "I think you're referring to the \"Kedai Tu\" in the video. It's a bit confusing. The video is about a man who is trying to sell a car to a woman, but the woman is not interested in buying it. The man then goes to a car dealer to try to sell the car to someone else, but the dealer is not interested in buying it either. The man then goes to a car dealer again, and the dealer is not interested in buying it either. The man then goes to a car dealer again, and the dealer is not interested in buying it either. The man then goes to a car dealer again, and the dealer is not interested in buying it either. The man then goes to a car dealer again, and the dealer is not interested in buying",
+      "density": 0.0071,
+      "markers": [
+        "kedai"
+      ]
+    },
+    {
+      "id": "my24",
+      "variety": "my",
+      "scenario": "news",
+      "prompt": "you dengar pasal the subsidy thing next month?",
+      "output": "I think you're referring to the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsidy\" in the context of the \"Subsid",
+      "density": 0.0,
+      "markers": []
+    },
+    {
+      "id": "my25",
+      "variety": "my",
+      "scenario": "news",
+      "prompt": "they cakap toll naik lagi, betul ke",
+      "output": "I think you're right. I'm not sure why I'm so confused. I'm just a normal person.",
+      "density": 0.0,
+      "markers": []
+    }
+  ]
+}
